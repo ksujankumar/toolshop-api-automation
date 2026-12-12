@@ -1,5 +1,6 @@
 import {test,expect} from '../src/fixtures/api.fixture'
 import {ENV} from '../src/config/env'
+import { loginResponseSchema } from '../src/schemas/login-response.shema'
 
 
 test('user can login', async({authClient})=>{
@@ -9,7 +10,11 @@ test('user can login', async({authClient})=>{
     )
     expect(loginResponse.status()).toBe(200)
 
-    const {access_token} = await loginResponse.json()
-    expect(access_token).toBeTruthy()
+    const body = await loginResponse.json()
+    
+    // schema validation
+    const validateResponse = loginResponseSchema.parse(body)
+    expect(validateResponse.access_token).toBeTruthy()
+
 
 })
