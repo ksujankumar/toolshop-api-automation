@@ -7,8 +7,6 @@ test('authenticated user can retrieve details',async({usersClient})=>{
 
     const body = await res.json()
 
-    console.log(body)
-
 
 })
 

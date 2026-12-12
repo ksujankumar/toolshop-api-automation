@@ -13,7 +13,7 @@ test.describe('Brands API', () => {
     expect(Array.isArray(body)).toBeTruthy();
     expect(body.length).toBeGreaterThan(0);
 
-    console.log(body)
+
   });
 
 
