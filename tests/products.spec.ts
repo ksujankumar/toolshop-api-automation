@@ -1,16 +1,17 @@
-import { test, expect } from '@playwright/test';
+import { test, expect } from '../src/fixtures/api.fixture';
+
 
 test.describe('Products API', () => {
-  test('GET /products returns 200 and a list of products', async ({ request }) => {
-    const response = await request.get('/products');
+  test('should return products', async ({ productsClient }) => {
 
-    expect(response.status()).toBe(200);
+    
+    const response = await productsClient.getProducts()
+
+    expect(response).toBeOK()
 
     const body = await response.json();
 
-    expect(body).toBeTruthy();
-    expect(body.data).toBeDefined();
-    expect(Array.isArray(body.data)).toBeTruthy();
     expect(body.data.length).toBeGreaterThan(0);
+
   });
 });

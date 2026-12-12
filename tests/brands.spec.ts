@@ -1,5 +1,4 @@
 import { test, expect } from '../src/fixtures/api.fixture';
-import { BrandsClient } from '../src/clients/brands.client';
 
 test.describe('Brands API', () => {
 
