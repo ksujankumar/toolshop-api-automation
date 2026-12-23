@@ -1,4 +1,4 @@
-import {test,expect} from '../src/fixtures/api.fixture'
+import {test,expect} from '../../src/fixtures/api.fixture'
 
 test('authenticated user can retrieve details',async({usersClient})=>{
 

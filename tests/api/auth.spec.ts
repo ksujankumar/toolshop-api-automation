@@ -1,6 +1,6 @@
-import {test,expect} from '../src/fixtures/api.fixture'
-import {ENV} from '../src/config/env'
-import { loginResponseSchema } from '../src/schemas/login-response.shema'
+import {test,expect} from '../../src/fixtures/api.fixture'
+import {ENV} from '../../src/config/env'
+import { loginResponseSchema } from '../../src/schemas/login-response.shema'
 
 
 test('user can login', async({authClient})=>{
