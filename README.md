@@ -23,7 +23,7 @@ End-to-end REST API test automation framework built with **Playwright** and **Ty
 3. **Configure environment variables:**
    Create a `.env` file in the root directory (see `.env.example`):
    ```env
-   BASE_URL=https://api.practicesoftwaretesting.com
+   API_BASE_URL=https://api.practicesoftwaretesting.com
    ```
 
 4. **Run the tests:**

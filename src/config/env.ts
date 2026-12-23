@@ -9,7 +9,7 @@ function getEnv(key:string){
 }
 
 export const ENV = {
-    BASE_URL: process.env.BASE_URL || 'https://api.practicesoftwaretesting.com',
+    API_BASE_URL: process.env.API_BASE_URL || 'https://api.practicesoftwaretesting.com',
     USER_EMAIL: getEnv('USER_EMAIL'),
     USER_PASSWORD: getEnv('USER_PASSWORD')
 }
